@@ -1,0 +1,11 @@
+[package]
+name = "bpf-ringbuf-drain"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+description = "Async wrapper around aya's BPF ring buffer for use with tokio"
+repository = "https://github.com/nixpt/bpf-ringbuf-drain"
+
+[dependencies]
+aya = "0.13"
+tokio = { version = "1", features = ["net"] }
