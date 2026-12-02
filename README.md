@@ -39,3 +39,9 @@ called once per successfully-parsed event. Items that fail to parse
 
 `T: Copy` (parsed event type). `parse: Fn(&[u8]) -> Option<T>`.
 `on_event: FnMut(T)`.
+
+`parse_copy<T: bytemuck::AnyBitPattern>(&[u8]) -> Option<T>` is the stock
+parser. Since 0.2.0 it needs `T: AnyBitPattern` (`#[derive(Clone, Copy,
+bytemuck::AnyBitPattern)]` on a `#[repr(C)]` event struct; padding is fine),
+so a record from the BPF side can never produce an invalid value. 0.1 took any
+`T: Copy`, which made `parse_copy::<bool>(&[2])` undefined behaviour.
