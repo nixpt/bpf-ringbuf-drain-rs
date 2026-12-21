@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-21
+
+- chore(versioning): CHANGELOG.md baseline v0.2.0
+
+
+
 ## [v0.2.0]
 
 Baseline: main at c2d6777, 2026-12-20.
