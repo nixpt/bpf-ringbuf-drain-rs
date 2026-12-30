@@ -4,7 +4,18 @@ version = "0.2.1"
 edition = "2021"
 license = "MIT OR Apache-2.0"
 description = "Async wrapper around aya's BPF ring buffer for use with tokio"
-repository = "https://github.com/nixpt/bpf-ringbuf-drain"
+repository = "https://github.com/nixpt/bpf-ringbuf-drain-rs"
+readme = "README.md"
+keywords = ["bpf", "aya", "ringbuf", "tokio", "async"]
+categories = ["asynchronous", "os::linux-apis"]
+include = [
+    "src/**",
+    "Cargo.toml",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE-MIT",
+    "LICENSE-APACHE",
+]
 
 [dependencies]
 aya = "0.13"

@@ -10,9 +10,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [0.2.1] - 2026-12-21
 
 - chore(versioning): CHANGELOG.md baseline v0.2.0
+- Add MIT/Apache-2.0 license files and clean package metadata for crates.io.
 
 
 
 ## [v0.2.0]
 
-Baseline: main at c2d6777, 2026-12-20.
+Baseline: v0.2.0, 2026-12-20.

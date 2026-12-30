@@ -4,9 +4,8 @@
 //! reactor via `AsyncFd`. Use `wait_and_drain` in a `tokio::select!` to react
 //! to ring-buffer events alongside timers and shutdown signals.
 //!
-//! Extracted from an internal BPF daemon so any future BPF
-//! observability consumer can reuse the drain plumbing without depending on
-//! daemon-specific types.
+//! The drain plumbing is generic so any future BPF observability consumer can
+//! reuse it without depending on daemon-specific event types.
 //!
 //! # Example
 //!

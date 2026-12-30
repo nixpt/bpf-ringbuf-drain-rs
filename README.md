@@ -5,9 +5,8 @@ use with tokio. Bridges aya's blocking ring-buffer API into the tokio reactor
 via `AsyncFd`, so a single `wait_and_drain` future can be `select!`'d against
 timers and shutdown signals.
 
-Extracted from an internal BPF daemon so any future BPF
-observability consumer can reuse the drain plumbing without depending on
-daemon-specific types.
+The drain plumbing is generic so any future BPF observability consumer can
+reuse it without depending on daemon-specific event types.
 
 ## Usage
 
